@@ -8,12 +8,6 @@ At present there are two individual sources, they are:
 
 Each external service has it's own implementation and may or may not require you to download or register for services, should you choose that implementation.
 
-## Default Cache
-The default cache holds items for a minimum of 30 minutes, default 2 hours.
-
-## Short Cache
-This cache is designed to hold cached items for only a minimum of 1 minute but default 5 minutes.
-
 # Settings
 The Geo Ip plugin can be configured using appsettings.json.  Add an entry called GeoIpPluginConfiguration, this has the following settings:
 
