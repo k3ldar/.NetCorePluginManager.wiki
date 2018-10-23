@@ -15,10 +15,13 @@ The Geo Ip plugin can be configured using appsettings.json.  Add an entry called
 Enum, this value can be None or IpStack. 
 
 ## Webnet77CSVData
-String, path to IpToCountry.csv for country data only obtained from [http://software77.net/geo-ip/](http://software77.net/geo-ip/).
+String, path to IpToCountry.csv for country data only, obtained from [http://software77.net/geo-ip/](http://software77.net/geo-ip/).
 
 ## IpStack
 This property has one sub property called ApiKey which can be obtained from https://ipstack.com/. 
+
+### ApiKey
+String, Api key obtained by registering with IpStack.
 
 # New Geo Ip providers
 There are plans to include other Geo Ip providers in the future, if you want one integrated [create an issue](https://github.com/k3ldar/.NetCorePluginManager/issues) and get involved or create an issue which someone else can pick up and implement.
