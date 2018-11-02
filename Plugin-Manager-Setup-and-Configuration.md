@@ -23,12 +23,16 @@ So the Main function would look like the following:
 # Step 2 - Configure Services
 This method allows the Plugin Manager to configure services for all Plugin modules.  It must be called before the call to AddMvc()
 
+using AspNetCore.PluginManager;
+
+Add ConfigurePluginManager() to AddMvc() method
+
         `public void ConfigureServices(IServiceCollection services)
         {
             // Allow plugin manager to configure all services in each plugin
             PluginManagerService.ConfigureServices(services);
 
-            services.AddMvc();
+            services.AddMvc().ConfigurePluginManager();
         }`
 
 # Step 3 - Configure Application
